@@ -1,0 +1,290 @@
+{
+  "lab": "MIHC Lab",
+  "name": "分子智能与健康计算",
+  "english": "Molecular Intelligence and Health Computing Laboratory",
+  "center": "广东省数智健康医疗工程技术研究中心",
+  "intro": "我们研究机器如何理解分子结构、医学文本与健康数据，从图学习和生成模型出发，探索从分子设计到个体健康预测的计算方法。",
+  "about": "团队依托广东省数智健康医疗工程技术研究中心，围绕图学习、分子智能与健康计算开展研究。我们关注三个相互关联的问题：如何表示复杂数据，如何用模型设计分子，以及如何验证模型对健康风险的判断。",
+  "research": [
+    {
+      "title": "图机器学习与多模态智能",
+      "en": "Graph & Multimodal Learning",
+      "text": "如何让模型同时理解结构、序列和文本？我们研究图神经网络、自监督学习与跨模态对齐，让不同形式的数据能够相互补充。",
+      "detail": "重点探索三维几何信息的编码、缺失模态下的表征学习，以及模型在新数据集上的泛化能力。",
+      "key": "graph",
+      "method": "以同一分子的图结构、三维构象与文字描述为例，我们用不同的编码器提取特征，再通过对比学习将对应的表征对齐。通过逐项移除数据模态和跨数据集测试，判断性能改善来自哪些信息，以及模型能否处理从未见过的结构。"
+    },
+    {
+      "title": "分子智能与生成式设计",
+      "en": "Molecular Intelligence & Design",
+      "text": "从分子结构预测性质，进一步从目标性质出发生成候选分子。研究涵盖分子预训练、蛋白质与小分子相互作用建模。",
+      "detail": "关注如何将结构约束融入生成模型，并从性质、多样性和可合成性等角度评价候选分子。",
+      "key": "molecule",
+      "method": "以候选分子筛选为例，先用分子图和空间构象学习结构与性质的关系，再用条件生成模型提出满足目标的候选结构。评估时按分子骨架划分数据，检查模型对新骨架的预测误差，同时比较生成结构的有效性与多样性。"
+    },
+    {
+      "title": "生物医学大模型与健康计算",
+      "en": "Biomedical AI & Health Computing",
+      "text": "结合医学文献、知识图谱与纵向健康记录，研究可追溯的医学知识检索、健康状态建模与疾病风险预测。",
+      "detail": "探索如何核验模型回答所引用的医学证据，以及如何评估预测模型在不同人群中的误差与不确定性。",
+      "key": "health",
+      "method": "针对医学问答，我们将答案拆成可以核验的陈述，逐条检查原文能否支持结论。针对纵向风险预测，我们按时间切分训练与测试数据，避免未来信息泄漏，并比较不同人群中预测概率与实际发生率的差距。"
+    }
+  ],
+  "news": [
+    {
+      "label": "2026.06",
+      "title": "专题研讨会：如何评估分子生成模型？",
+      "text": "讨论分子有效性、结构多样性和新颖性指标的适用范围。",
+      "url": "",
+      "demo": true,
+      "slug": "news-01",
+      "body": "研讨会选取两组生成结果，分别统计重复结构和新骨架的比例。讨论的重点是，两个模型即使有效性得分接近，生成结果的覆盖范围也可能有明显差异。"
+    },
+    {
+      "label": "2026.05",
+      "title": "论文分享：从分子图到自然语言",
+      "text": "围绕图与文本的对齐方法，比较对比学习和生成式训练。",
+      "url": "",
+      "demo": true,
+      "slug": "news-02",
+      "body": "分享从一个检索问题出发：输入一句自然语言描述，如何找出对应的分子图？讨论环节比较了不同负样本对检索排名的影响。"
+    },
+    {
+      "label": "2026.04",
+      "title": "健康计算读书会：时间序列中的缺失值",
+      "text": "讨论不规则采样对健康风险预测的影响。",
+      "url": "",
+      "demo": true,
+      "slug": "news-03",
+      "body": "成员对比了前向填充和保留缺失标记两种方案，并区分设备停机、间隔采样与真实零值。"
+    },
+    {
+      "label": "2026.03",
+      "title": "春季读书会公布选题",
+      "text": "本学期将围绕图表示学习、分子生成与健康数据建模展开讨论。",
+      "url": "",
+      "demo": true,
+      "slug": "news-04",
+      "body": "每次读书会由一名同学介绍论文，另一名同学复核实验设置。参与者可以提前提交想讨论的问题。"
+    }
+  ],
+  "people": [
+    {
+      "group": "团队负责人",
+      "title": "林知远",
+      "text": "独立 PI · 图机器学习与分子智能",
+      "url": "",
+      "demo": true,
+      "slug": "people-01",
+      "body": "主要关注图结构与自然语言的联合表示，探索如何将通用机器学习方法用于分子检索和健康数据分析。负责团队研究规划与学生指导。",
+      "photo": "images/1.jpg"
+    },
+    {
+      "group": "研究人员",
+      "title": "陈予安",
+      "text": "博士后 · 分子生成模型",
+      "url": "",
+      "demo": true,
+      "slug": "people-02",
+      "body": "研究几何约束下的分子生成，关注生成模型的评价与不同骨架上的泛化表现。",
+      "photo": "images/2.jpg"
+    },
+    {
+      "group": "博士研究生",
+      "title": "许清和",
+      "text": "多模态表征学习",
+      "url": "",
+      "demo": true,
+      "slug": "people-03",
+      "body": "研究分子图与文本之间的对齐，近期关注语义相近但结构不同的检索样本。",
+      "photo": "images/3.jpg"
+    },
+    {
+      "group": "博士研究生",
+      "title": "周明川",
+      "text": "分子性质预测",
+      "url": "",
+      "demo": true,
+      "slug": "people-04",
+      "body": "研究如何利用分子构象预测性质，关注数据划分方式对模型评估的影响。",
+      "photo": "images/4.jpg"
+    },
+    {
+      "group": "硕士研究生",
+      "title": "沈一宁",
+      "text": "医学知识检索",
+      "url": "",
+      "demo": true,
+      "slug": "people-05",
+      "body": "研究医学问答中的证据检索，关注如何将回答中的具体陈述与文献原文对应起来。",
+      "photo": "images/5.jpg"
+    },
+    {
+      "group": "硕士研究生",
+      "title": "叶嘉文",
+      "text": "健康时间序列建模",
+      "url": "",
+      "demo": true,
+      "slug": "people-06",
+      "body": "研究不规则采样的健康时间序列，关注数据缺失对风险预测校准的影响。",
+      "photo": "images/6.jpg"
+    }
+  ],
+  "papers": [
+    {
+      "label": "2026",
+      "title": "Cross-Modal Alignment of Molecular Graphs and Scientific Text",
+      "text": "许清和、林知远 · 示例会议 A",
+      "url": "",
+      "key": "graph",
+      "demo": true,
+      "featured": true
+    },
+    {
+      "label": "2026",
+      "title": "Geometry-Aware Generation of Molecules under Property Constraints",
+      "text": "陈予安、周明川、林知远 · 示例期刊 B",
+      "url": "",
+      "key": "molecule",
+      "demo": true,
+      "featured": true
+    },
+    {
+      "label": "2025",
+      "title": "Evidence Tracing for Biomedical Question Answering",
+      "text": "沈一宁、林知远 · 示例会议 C",
+      "url": "",
+      "key": "health",
+      "demo": true,
+      "featured": true
+    },
+    {
+      "label": "2025",
+      "title": "Calibrating Risk Predictions from Irregular Health Records",
+      "text": "叶嘉文、林知远 · 示例期刊 D",
+      "url": "",
+      "key": "health",
+      "demo": true,
+      "featured": false
+    }
+  ],
+  "scholar": "https://scholar.google.com.hk/citations?user=KiRnrXgAAAAJ&hl=zh-CN",
+  "join": "欢迎对机器学习、分子建模或健康数据分析感兴趣的同学与研究者交流。来信时可简要介绍你的研究兴趣、相关项目，以及希望共同探索的问题。",
+  "email": "",
+  "address": "",
+  "patents": [
+    {
+      "label": "2026",
+      "title": "一种融合图结构与文本的分子检索方法",
+      "text": "发明人：许清和、林知远 · 申请号：CNXXXXXXXX · 申请中",
+      "url": "",
+      "key": "graph",
+      "demo": true,
+      "featured": false
+    }
+  ],
+  "admit": "研究生招生面向关注人工智能与科学计算的同学。建议具备 Python 编程、线性代数和概率统计基础。申请交流时，请准备个人简历、一项能体现你研究能力的项目或作品，以及希望探索的具体问题。招生资格、名额和时间以当年正式招生简章为准。",
+  "activities": [
+    {
+      "label": "2026.06.18",
+      "category": "学术交流",
+      "title": "当分子图遇到文本：跨模态检索讨论会",
+      "text": "成员分别用分子名称和结构描述检索同一批样本，比较两种查询方式的排序差异，并讨论如何识别训练集中的重复记录。",
+      "url": "",
+      "demo": true,
+      "slug": "activities-01",
+      "body": "小组将检索失败的案例分为同义词、描述歧义与结构相似三类，并为每类整理一组对照样本。",
+      "gallery": [
+        {
+          "image": "images/7.jpg",
+          "caption": "围绕检索结果展开讨论"
+        },
+        {
+          "image": "images/11.jpg",
+          "caption": "白板整理讨论要点"
+        }
+      ]
+    },
+    {
+      "label": "2026.05.23",
+      "category": "团队日常",
+      "title": "周末徒步与摄影分享",
+      "text": "大家沿湖分组徒步，途中记录沿岸植物和光影变化。返程后，成员各选出一张照片，分享拍摄背后的故事。",
+      "url": "",
+      "demo": true,
+      "slug": "activities-02",
+      "body": "沿途设置了三个拍摄主题：水面倒影、植物纹理和集体合影。分享会上，大家票选出最适合制作纪念明信片的作品。",
+      "gallery": [
+        {
+          "image": "images/8.jpg",
+          "caption": "山间徒步"
+        }
+      ]
+    },
+    {
+      "label": "2026.04.16",
+      "category": "学术交流",
+      "title": "论文复现工作坊：如何划分时间序列数据",
+      "text": "两组同学分别演示随机划分和按时间划分的结果，逐项检查特征中是否混入预测时点之后的信息。",
+      "url": "",
+      "demo": true,
+      "slug": "activities-03",
+      "body": "工作坊从一份模拟数据出发，检查归一化和滑动窗口构造的先后顺序。每组最后提交了一份数据泄漏检查清单。",
+      "gallery": [
+        {
+          "image": "images/9.jpg",
+          "caption": "对照实验结果"
+        }
+      ]
+    },
+    {
+      "label": "2026.03.12",
+      "category": "团队日常",
+      "title": "新学期项目开放日",
+      "text": "高年级同学带来项目演示，新成员按兴趣交流选题，并结对完成第一次代码走读。",
+      "url": "",
+      "demo": true,
+      "slug": "activities-04",
+      "body": "开放日分为项目演示、自由提问与结对交流。新成员从复现实验开始，记录运行环境、输入样例和预期结果。",
+      "gallery": [
+        {
+          "image": "images/10.jpg",
+          "caption": "项目小组交流"
+        }
+      ]
+    }
+  ],
+  "datasets": [
+    {
+      "title": "分子结构与文本配对集",
+      "text": "每条记录包含分子编号、SMILES 字符串和中文描述，可用于演示结构与文本的双向检索。",
+      "sample": "id,smiles,description\nM01,CCO,乙醇是一种含有羟基的醇\nM02,CC(=O)O,乙酸是一种含有羧基的有机酸",
+      "output": "Cross-Modal Alignment of Molecular Graphs and Scientific Text",
+      "url": "",
+      "demo": true,
+      "slug": "datasets-01",
+      "body": "以 description 为查询文本、smiles 为检索目标，使用 id 关联配对记录。可先隐藏一列来验证读取与匹配流程。"
+    },
+    {
+      "title": "分子性质回归样例集",
+      "text": "以分子结构为输入、摩尔质量为预测目标，演示回归任务的数据格式。摩尔质量单位为 g/mol。",
+      "sample": "id,smiles,molar_mass_g_mol\nP01,CCO,46.07\nP02,CC(=O)O,60.05",
+      "output": "Geometry-Aware Generation of Molecules under Property Constraints",
+      "url": "",
+      "demo": true,
+      "slug": "datasets-02",
+      "body": "以 smiles 为输入，molar_mass_g_mol 为回归目标。两条样例仅用于检查读取格式，不适合训练或评价模型。"
+    },
+    {
+      "title": "健康时间序列模拟集",
+      "text": "按小时记录虚拟个体的步数与平均心率，适合演示时间窗口切分。全部数值为模拟数据。",
+      "sample": "id,hour,steps,mean_bpm\nS01,08:00,320,78\nS01,09:00,580,86",
+      "output": "Calibrating Risk Predictions from Irregular Health Records",
+      "url": "",
+      "demo": true,
+      "slug": "datasets-03",
+      "body": "按 id 分组并按 hour 排序。steps 表示该小时的步数，mean_bpm 表示平均心率。样例不包含真实参与者信息。"
+    }
+  ]
+}
