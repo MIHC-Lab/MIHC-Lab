@@ -209,7 +209,19 @@
       "featured": false
     },
     {
+      "label": "2026",
+      "title": "Unveiling deceptive narratives: Interpretable machine learning for rhetorical device analysis in fake news detection",
+      "text": "Kai Meng, Jiachun Wu, Peiliang Zhang, et al.\nTelematics and Informatics. 2026: 102466.\nSSCI 1区, 中科院一区,",
       "key": "Others",
+      "demo": false,
+      "featured": false
+    },
+    {
+      "label": "2026",
+      "title": "MEDL-DDI: Example-Driven Learning with Multi-Source Features for Predicting Drug-Drug Interaction",
+      "text": "Haixue Zhao, Yunjiong Liu, Peiliang Zhang, et al.\nIEEE Journal of Biomedical and Health Informatics. 2026, 30(7): 5820-5831.\n中科院二区",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11316393",
+      "key": "MIGD",
       "demo": false,
       "featured": false
     }
