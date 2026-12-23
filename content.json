@@ -50,7 +50,6 @@
       "demo": false
     },
     {
-      "photo": "images/2.jpg",
       "slug": "people-02",
       "body": "研究几何约束下的分子生成，关注生成模型的评价与不同骨架上的泛化表现。",
       "title": "陈予安",
