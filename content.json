@@ -95,8 +95,7 @@
       "label": "2026",
       "title": "Cross-Modal Alignment of Molecular Graphs and Scientific Text",
       "text": "许清和、林知远 · 示例会议 A",
-      "key": "graph、molecule",
-      "demo": true,
+      "demo": false,
       "featured": true
     },
     {
@@ -125,7 +124,7 @@
     }
   ],
   "scholar": "https://scholar.google.com.hk/citations?user=KiRnrXgAAAAJ&hl=zh-CN",
-  "join": "欢迎对机器学习、分子建模或健康数据分析感兴趣的同学与研究者交流。来信时可简要介绍你的研究兴趣、相关项目，以及希望共同探索的问题。",
+  "join": "MIHC Lab秉持开放、共享、协作与创新的科研理念，诚挚欢迎国内外高校、科研院所、医疗机构及企业的专家学者与科研人员开展学术交流与科研合作。我们聚焦人工智能与分子科学、医疗健康的交叉前沿，围绕多模态学习、分子智能、生成式人工智能、生物医学大模型及健康计算等领域，期待通过学术访问、专题研讨、联合研究、项目申报、数据共享及人才联合培养等多种形式，促进不同学科之间的知识交流与优势互补，共同探索具有重要科学价值和实际应用意义的研究问题。\n\n我们诚邀具有共同研究兴趣的学者和团队与我们建立长期、稳定的合作关系，携手推动人工智能驱动的科学发现与医疗健康技术创新。如有学术交流、访问或合作意向，欢迎随时通过电子邮件与我们联系。",
   "email": "cheungbl@ieee.org",
   "patents": [
     {
