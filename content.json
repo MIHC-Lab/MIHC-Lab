@@ -94,25 +94,28 @@
     {
       "label": "2026",
       "title": "Cross-Domain Molecular Relational Learning: Leveraging Chemical Structure-Activity Analysis",
-      "text": "Peiliang Zhang, Jingling Yuan*, Shiqing Wu, et al.\n\nProceedings of the 32nd SIGKDD Conference on Knowledge Discovery and Data Mining. 2026: 6488-6499.",
+      "text": "Peiliang Zhang, Jingling Yuan*, Shiqing Wu, et al.\nProceedings of the 32nd SIGKDD Conference on Knowledge Discovery and Data Mining. 2026: 6488-6499.\nCCF A会议",
       "url": "https://dl.acm.org/doi/10.1145/3770855.3817694",
+      "key": "MIGD",
       "demo": false,
       "featured": true
     },
     {
       "label": "2026",
       "title": "Representational Alignment with Chemical Induced Fit for Molecular Relational Learning",
-      "text": "Peiliang Zhang, Jingling Yuan*, Qing Xie, et al. · Proceedings of the 32nd SIGKDD Conference on Knowledge Discovery and Data Mining. 2026: 12892-12903.",
+      "text": "Peiliang Zhang, Jingling Yuan*, Qing Xie, et al.\nProceedings of the 32nd SIGKDD Conference on Knowledge Discovery and Data Mining. 2026: 12892-12903.\nCCF A会议",
       "url": "https://dl.acm.org/doi/10.1145/3770855.3818850",
+      "key": "MIGD",
       "demo": false,
       "featured": true
     },
     {
       "label": "2025",
       "title": "Subgraph Information Bottleneck with Causal Dependency for Stable Molecular Relational Learning",
-      "text": "Peiliang Zhang, Jingling Yuan*, Chao Che, et al.· Proceedings of the 34th International Joint Conference on Artificial Intelligence. 2025: 7931-7939.",
+      "text": "Peiliang Zhang, Jingling Yuan*, Chao Che, et al.\nProceedings of the 34th International Joint Conference on Artificial Intelligence. 2025: 7931-7939.\nCCF A会议",
       "url": "https://doi.org/10.24963/ijcai.2025/882",
-      "demo": true,
+      "key": "MIGD",
+      "demo": false,
       "featured": true
     },
     {
@@ -120,7 +123,7 @@
       "title": "Multi-Category Fusion Contrastive Learning with Core Data Selection for Robust RGB Image-based Dental Caries Classification",
       "text": "Peiliang Zhang, Yaru Chen, Yunjiong Liu, et al. · Information Fusion. 2025, 124: 103390.",
       "url": "https://doi.org/10.1016/j.inffus.2025.103390",
-      "key": "health",
+      "key": "KMHC",
       "demo": false,
       "featured": true
     },
