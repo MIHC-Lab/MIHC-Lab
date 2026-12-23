@@ -93,16 +93,17 @@
   "papers": [
     {
       "label": "2026",
-      "title": "Cross-Modal Alignment of Molecular Graphs and Scientific Text",
-      "text": "许清和、林知远 · 示例会议 A",
+      "title": "Cross-Domain Molecular Relational Learning: Leveraging Chemical Structure-Activity Analysis",
+      "text": "Peiliang Zhang, Jingling Yuan*, Shiqing Wu, et al. Proceedings of the 32nd SIGKDD Conference on Knowledge Discovery and Data Mining. 2026: 6488-6499.",
+      "url": "https://dl.acm.org/doi/10.1145/3770855.3817694",
       "demo": false,
       "featured": true
     },
     {
       "label": "2026",
-      "title": "Geometry-Aware Generation of Molecules under Property Constraints",
-      "text": "陈予安、周明川、林知远 · 示例期刊 B",
-      "key": "molecule",
+      "title": "Representational Alignment with Chemical Induced Fit for Molecular Relational Learning",
+      "text": "Peiliang Zhang, Jingling Yuan*, Qing Xie, et al. · Proceedings of the 32nd SIGKDD Conference on Knowledge Discovery and Data Mining. 2026: 12892-12903.",
+      "url": "https://dl.acm.org/doi/10.1145/3770855.3818850",
       "demo": true,
       "featured": true
     },
