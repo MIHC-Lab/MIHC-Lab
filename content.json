@@ -145,94 +145,29 @@
     {
       "gallery": [
         {
-          "image": "images/7.jpg",
-          "caption": "围绕检索结果展开讨论"
+          "image": "images/11.jpg",
+          "caption": "敬请期待"
         },
         {
           "image": "images/11.jpg",
-          "caption": "白板整理讨论要点"
+          "caption": "敬请期待"
         }
       ],
       "slug": "activities-01",
-      "body": "小组将检索失败的案例分为同义词、描述歧义与结构相似三类，并为每类整理一组对照样本。",
-      "label": "2026.06.18",
+      "body": "敬请期待",
+      "label": "2026.06",
       "category": "学术交流",
-      "title": "当分子图遇到文本：跨模态检索讨论会",
-      "text": "成员分别用分子名称和结构描述检索同一批样本，比较两种查询方式的排序差异，并讨论如何识别训练集中的重复记录。",
-      "demo": true
-    },
-    {
-      "gallery": [
-        {
-          "image": "images/8.jpg",
-          "caption": "山间徒步"
-        }
-      ],
-      "slug": "activities-02",
-      "body": "沿途设置了三个拍摄主题：水面倒影、植物纹理和集体合影。分享会上，大家票选出最适合制作纪念明信片的作品。",
-      "label": "2026.05.23",
-      "category": "团队日常",
-      "title": "周末徒步与摄影分享",
-      "text": "大家沿湖分组徒步，途中记录沿岸植物和光影变化。返程后，成员各选出一张照片，分享拍摄背后的故事。",
-      "demo": true
-    },
-    {
-      "gallery": [
-        {
-          "image": "images/9.jpg",
-          "caption": "对照实验结果"
-        }
-      ],
-      "slug": "activities-03",
-      "body": "工作坊从一份模拟数据出发，检查归一化和滑动窗口构造的先后顺序。每组最后提交了一份数据泄漏检查清单。",
-      "label": "2026.04.16",
-      "category": "学术交流",
-      "title": "论文复现工作坊：如何划分时间序列数据",
-      "text": "两组同学分别演示随机划分和按时间划分的结果，逐项检查特征中是否混入预测时点之后的信息。",
-      "demo": true
-    },
-    {
-      "gallery": [
-        {
-          "image": "images/10.jpg",
-          "caption": "项目小组交流"
-        }
-      ],
-      "slug": "activities-04",
-      "body": "开放日分为项目演示、自由提问与结对交流。新成员从复现实验开始，记录运行环境、输入样例和预期结果。",
-      "label": "2026.03.12",
-      "category": "团队日常",
-      "title": "新学期项目开放日",
-      "text": "高年级同学带来项目演示，新成员按兴趣交流选题，并结对完成第一次代码走读。",
+      "title": "敬请期待",
+      "text": "敬请期待",
       "demo": true
     }
   ],
   "datasets": [
     {
       "slug": "datasets-01",
-      "body": "以 description 为查询文本、smiles 为检索目标，使用 id 关联配对记录。可先隐藏一列来验证读取与匹配流程。",
-      "title": "分子结构与文本配对集",
-      "text": "每条记录包含分子编号、SMILES 字符串和中文描述，可用于演示结构与文本的双向检索。",
-      "sample": "id,smiles,description\nM01,CCO,乙醇是一种含有羟基的醇\nM02,CC(=O)O,乙酸是一种含有羧基的有机酸",
-      "output": "Cross-Modal Alignment of Molecular Graphs and Scientific Text",
-      "demo": true
-    },
-    {
-      "slug": "datasets-02",
-      "body": "以 smiles 为输入，molar_mass_g_mol 为回归目标。两条样例仅用于检查读取格式，不适合训练或评价模型。",
-      "title": "分子性质回归样例集",
-      "text": "以分子结构为输入、摩尔质量为预测目标，演示回归任务的数据格式。摩尔质量单位为 g/mol。",
-      "sample": "id,smiles,molar_mass_g_mol\nP01,CCO,46.07\nP02,CC(=O)O,60.05",
-      "output": "Geometry-Aware Generation of Molecules under Property Constraints",
-      "demo": true
-    },
-    {
-      "slug": "datasets-03",
-      "body": "按 id 分组并按 hour 排序。steps 表示该小时的步数，mean_bpm 表示平均心率。样例不包含真实参与者信息。",
-      "title": "健康时间序列模拟集",
-      "text": "按小时记录虚拟个体的步数与平均心率，适合演示时间窗口切分。全部数值为模拟数据。",
-      "sample": "id,hour,steps,mean_bpm\nS01,08:00,320,78\nS01,09:00,580,86",
-      "output": "Calibrating Risk Predictions from Irregular Health Records",
+      "body": "敬请期待······",
+      "title": "敬请期待",
+      "text": "敬请期待······",
       "demo": true
     }
   ]
