@@ -94,7 +94,7 @@
     {
       "label": "2026",
       "title": "Cross-Domain Molecular Relational Learning: Leveraging Chemical Structure-Activity Analysis",
-      "text": "Peiliang Zhang, Jingling Yuan*, Shiqing Wu, et al. Proceedings of the 32nd SIGKDD Conference on Knowledge Discovery and Data Mining. 2026: 6488-6499.",
+      "text": "Peiliang Zhang, Jingling Yuan*, Shiqing Wu, et al.\n\nProceedings of the 32nd SIGKDD Conference on Knowledge Discovery and Data Mining. 2026: 6488-6499.",
       "url": "https://dl.acm.org/doi/10.1145/3770855.3817694",
       "demo": false,
       "featured": true
@@ -125,6 +125,7 @@
       "featured": true
     },
     {
+      "text": "Peiliang Zhang, Jijun Wang, Jingling Yuan*, et al.",
       "demo": false,
       "featured": false
     }
