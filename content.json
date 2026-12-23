@@ -182,6 +182,34 @@
       "featured": false
     },
     {
+      "label": "2023",
+      "title": "KSGTN-DDI: Key Substructure-Aware Graph Transformer Network for Drug-Drug Interaction Prediction",
+      "text": "Peiliang Zhang, Yuanjie Liu, Zhishu Shen*.\nProceedings of the 17th IEEE International Conference on Bioinformatics and Biomedicine. 2023: 974-977.\nCCF B会议",
+      "url": "https://ieeexplore.ieee.org/document/10385795",
+      "key": "MIGD",
+      "demo": false,
+      "featured": false
+    },
+    {
+      "label": "2022",
+      "title": "DeepMGT-DTI: Transformer Network Incorporating Multilayer Graph Information for Drug-Target Interaction Prediction",
+      "text": "Peiliang Zhang, Ziqi Wei, Chao Che*, et al.\nComputers in Biology and Medicine. 2022, 142: 105214.\n中科院二区",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0010482522000063",
+      "key": "MIGD",
+      "demo": false,
+      "featured": false
+    },
+    {
+      "label": "2021",
+      "title": "Constrained Transformer Network for ECG Signal Processing and Arrhythmia Classification",
+      "text": "Chao Che*, Peiliang Zhang, Min Zhu, et al.\nBMC Medical Informatics and Decision Making. 2021, 21(1): 1-13.\n中科院三区",
+      "url": "https://bmcmedinformdecismak.biomedcentral.com/articles/10.1186/s12911-021-01546-2",
+      "key": "KMHC",
+      "demo": false,
+      "featured": false
+    },
+    {
+      "key": "Others",
       "demo": false,
       "featured": false
     }
