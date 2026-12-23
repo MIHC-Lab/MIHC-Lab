@@ -125,7 +125,46 @@
       "featured": true
     },
     {
-      "text": "Peiliang Zhang, Jijun Wang, Jingling Yuan*, et al.",
+      "label": "2026",
+      "title": "Core-Aware Contrastive Learning with Substructure Adaptivity for Stable Drug-Drug Interaction Event Prediction in Consumer Healthcare",
+      "text": "Peiliang Zhang, Jijun Wang, Jingling Yuan*, et al.\n\nIEEE Transactions on Consumer Electronics. 2026, 72(4): 7944-7956.",
+      "url": "https://ieeexplore.ieee.org/document/11558463",
+      "demo": false,
+      "featured": false
+    },
+    {
+      "label": "2026",
+      "title": "Prototype Learning with Structural-Semantic Alignment for Interpretable Molecular Relational Learning",
+      "text": "Peiliang Zhang, Jingling Yuan*, Jianmin Wang, et al.\n\nKnowledge-Based Systems. 2026, 337: 115460.",
+      "url": "https://doi.org/10.1016/j.knosys.2026.115460",
+      "demo": false,
+      "featured": false
+    },
+    {
+      "label": "2024",
+      "title": "NCH-DDA: Neighborhood Contrastive Learning Heterogeneous Network for Drug-Disease Association Prediction",
+      "text": "Peiliang Zhang, Chao Che*, Bo Jin, et al.\n\nxpert Systems with Applications. 2024, 238: 121855.",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0957417423023576",
+      "demo": false,
+      "featured": false
+    },
+    {
+      "label": "2023",
+      "title": "IEA-GNN: Anchor-aware Graph Neural Network Fused with Information Entropy for Node Classification and Link Prediction",
+      "text": "Peiliang Zhang, Jiatao Chen, Chao Che*, et al.\n\nInformation Sciences. 2023, 634: 665-676.",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0020025523003171",
+      "demo": false,
+      "featured": false
+    },
+    {
+      "label": "2025",
+      "title": "Core Inter-Category Contrastive Learning for Enhancing Robustness of Caries Classification",
+      "text": "Peiliang Zhang, Yaru Chen, Yunjiong Liu, et al.\n\nProceedings of the 15th ACM International Conference on Multimedia Retrieval. 2025: 2108-2112.",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3731715.3735088",
+      "demo": false,
+      "featured": false
+    },
+    {
       "demo": false,
       "featured": false
     }
