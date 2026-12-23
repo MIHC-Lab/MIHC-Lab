@@ -35,25 +35,24 @@
     {
       "slug": "news-01",
       "label": "2027.01",
-      "title": "🎉🎉🎉MICH Lab成立！",
+      "title": "🎉🎉🎉MIHC Lab成立！",
       "demo": false
     }
   ],
   "people": [
     {
-      "photo": "images/1.jpg",
+      "photo": "images/Perry.JPG",
       "slug": "people-01",
-      "body": "主要关注图结构与自然语言的联合表示，探索如何将通用机器学习方法用于分子检索和健康数据分析。负责团队研究规划与学生指导。",
+      "body": "Perry是广东医科大学的博士后，MIHC Lab的发起人，研究兴趣为AI4S、医学信息学和数据挖掘。他在武汉理工大学获得计算机科学与技术专业的博士学位，并曾赴Yonsei University访学学习。",
       "group": "团队负责人",
       "title": "Perry Cheung",
-      "text": "独立 PI · 图机器学习与分子智能",
+      "text": "博士后· AI for Science",
       "demo": false
     },
     {
       "photo": "images/2.jpg",
       "slug": "people-02",
       "body": "研究几何约束下的分子生成，关注生成模型的评价与不同骨架上的泛化表现。",
-      "group": "研究人员",
       "title": "陈予安",
       "text": "博士后 · 分子生成模型",
       "demo": true
