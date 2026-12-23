@@ -110,6 +110,40 @@
       "featured": true
     },
     {
+      "label": "2026",
+      "title": "Prototype Learning with Structural-Semantic Alignment for Interpretable Molecular Relational Learning",
+      "text": "Peiliang Zhang, Jingling Yuan*, Jianmin Wang, et al.\nKnowledge-Based Systems. 2026, 337: 115460.\n中科院一区",
+      "url": "https://doi.org/10.1016/j.knosys.2026.115460",
+      "key": "MIGD",
+      "demo": false,
+      "featured": false
+    },
+    {
+      "label": "2026",
+      "title": "Core-Aware Contrastive Learning with Substructure Adaptivity for Stable Drug-Drug Interaction Event Prediction in Consumer Healthcare",
+      "text": "Peiliang Zhang, Jijun Wang, Jingling Yuan*, et al.\nIEEE Transactions on Consumer Electronics. 2026, 72(4): 7944-7956.\n中科院二区",
+      "url": "https://ieeexplore.ieee.org/document/11558463",
+      "key": "MIGD",
+      "demo": false,
+      "featured": false
+    },
+    {
+      "label": "2026",
+      "title": "Unveiling deceptive narratives: Interpretable machine learning for rhetorical device analysis in fake news detection",
+      "text": "Kai Meng, Jiachun Wu, Peiliang Zhang, et al.\nTelematics and Informatics. 2026: 102466.\nSSCI 1区, 中科院一区,",
+      "demo": false,
+      "featured": false
+    },
+    {
+      "label": "2026",
+      "title": "MEDL-DDI: Example-Driven Learning with Multi-Source Features for Predicting Drug-Drug Interaction",
+      "text": "Haixue Zhao, Yunjiong Liu, Peiliang Zhang, et al.\nIEEE Journal of Biomedical and Health Informatics. 2026, 30(7): 5820-5831.\n中科院二区",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11316393",
+      "key": "MIGD",
+      "demo": false,
+      "featured": false
+    },
+    {
       "label": "2025",
       "title": "Subgraph Information Bottleneck with Causal Dependency for Stable Molecular Relational Learning",
       "text": "Peiliang Zhang, Jingling Yuan*, Chao Che, et al.\nProceedings of the 34th International Joint Conference on Artificial Intelligence. 2025: 7931-7939.\nCCF A会议",
@@ -128,99 +162,11 @@
       "featured": true
     },
     {
-      "label": "2026",
-      "title": "Core-Aware Contrastive Learning with Substructure Adaptivity for Stable Drug-Drug Interaction Event Prediction in Consumer Healthcare",
-      "text": "Peiliang Zhang, Jijun Wang, Jingling Yuan*, et al.\nIEEE Transactions on Consumer Electronics. 2026, 72(4): 7944-7956.\n中科院二区",
-      "url": "https://ieeexplore.ieee.org/document/11558463",
-      "key": "MIGD",
-      "demo": false,
-      "featured": false
-    },
-    {
-      "label": "2026",
-      "title": "Prototype Learning with Structural-Semantic Alignment for Interpretable Molecular Relational Learning",
-      "text": "Peiliang Zhang, Jingling Yuan*, Jianmin Wang, et al.\nKnowledge-Based Systems. 2026, 337: 115460.\n中科院一区",
-      "url": "https://doi.org/10.1016/j.knosys.2026.115460",
-      "key": "MIGD",
-      "demo": false,
-      "featured": false
-    },
-    {
-      "label": "2024",
-      "title": "NCH-DDA: Neighborhood Contrastive Learning Heterogeneous Network for Drug-Disease Association Prediction",
-      "text": "Peiliang Zhang, Chao Che*, Bo Jin, et al.\nExpert Systems with Applications. 2024, 238: 121855.\n中科院一区",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0957417423023576",
-      "key": "MRML",
-      "demo": false,
-      "featured": false
-    },
-    {
-      "label": "2023",
-      "title": "IEA-GNN: Anchor-aware Graph Neural Network Fused with Information Entropy for Node Classification and Link Prediction",
-      "text": "Peiliang Zhang, Jiatao Chen, Chao Che*, et al.\nInformation Sciences. 2023, 634: 665-676.\n中科院一区",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0020025523003171",
-      "key": "MRML",
-      "demo": false,
-      "featured": false
-    },
-    {
       "label": "2025",
       "title": "Core Inter-Category Contrastive Learning for Enhancing Robustness of Caries Classification",
       "text": "Peiliang Zhang, Yaru Chen, Yunjiong Liu, et al.\nProceedings of the 15th ACM International Conference on Multimedia Retrieval. 2025: 2108-2112.\nCCF B会议",
       "url": "https://dl.acm.org/doi/abs/10.1145/3731715.3735088",
       "key": "KMHC",
-      "demo": false,
-      "featured": false
-    },
-    {
-      "label": "2024",
-      "title": "Key Substructure Learning with Chemical Intuition for Material Property Prediction",
-      "text": "Peiliang Zhang, Jingling Yuan*, Lin Li, et al.\nProceedings of the 29th International Conference on Database Systems for Advanced Applications. 2024: 87-103.\nCCF B会议",
-      "url": "https://link.springer.com/chapter/10.1007/978-981-97-5575-2_6",
-      "key": "MIGD",
-      "demo": false,
-      "featured": false
-    },
-    {
-      "label": "2023",
-      "title": "KSGTN-DDI: Key Substructure-Aware Graph Transformer Network for Drug-Drug Interaction Prediction",
-      "text": "Peiliang Zhang, Yuanjie Liu, Zhishu Shen*.\nProceedings of the 17th IEEE International Conference on Bioinformatics and Biomedicine. 2023: 974-977.\nCCF B会议",
-      "url": "https://ieeexplore.ieee.org/document/10385795",
-      "key": "MIGD",
-      "demo": false,
-      "featured": false
-    },
-    {
-      "label": "2022",
-      "title": "DeepMGT-DTI: Transformer Network Incorporating Multilayer Graph Information for Drug-Target Interaction Prediction",
-      "text": "Peiliang Zhang, Ziqi Wei, Chao Che*, et al.\nComputers in Biology and Medicine. 2022, 142: 105214.\n中科院二区",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0010482522000063",
-      "key": "MIGD",
-      "demo": false,
-      "featured": false
-    },
-    {
-      "label": "2021",
-      "title": "Constrained Transformer Network for ECG Signal Processing and Arrhythmia Classification",
-      "text": "Chao Che*, Peiliang Zhang, Min Zhu, et al.\nBMC Medical Informatics and Decision Making. 2021, 21(1): 1-13.\n中科院三区",
-      "url": "https://bmcmedinformdecismak.biomedcentral.com/articles/10.1186/s12911-021-01546-2",
-      "key": "KMHC",
-      "demo": false,
-      "featured": false
-    },
-    {
-      "label": "2026",
-      "title": "Unveiling deceptive narratives: Interpretable machine learning for rhetorical device analysis in fake news detection",
-      "text": "Kai Meng, Jiachun Wu, Peiliang Zhang, et al.\nTelematics and Informatics. 2026: 102466.\nSSCI 1区, 中科院一区,",
-      "demo": false,
-      "featured": false
-    },
-    {
-      "label": "2026",
-      "title": "MEDL-DDI: Example-Driven Learning with Multi-Source Features for Predicting Drug-Drug Interaction",
-      "text": "Haixue Zhao, Yunjiong Liu, Peiliang Zhang, et al.\nIEEE Journal of Biomedical and Health Informatics. 2026, 30(7): 5820-5831.\n中科院二区",
-      "url": "https://ieeexplore.ieee.org/abstract/document/11316393",
-      "key": "MIGD",
       "demo": false,
       "featured": false
     },
@@ -269,6 +215,24 @@
     },
     {
       "label": "2024",
+      "title": "NCH-DDA: Neighborhood Contrastive Learning Heterogeneous Network for Drug-Disease Association Prediction",
+      "text": "Peiliang Zhang, Chao Che*, Bo Jin, et al.\nExpert Systems with Applications. 2024, 238: 121855.\n中科院一区",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0957417423023576",
+      "key": "MRML",
+      "demo": false,
+      "featured": false
+    },
+    {
+      "label": "2024",
+      "title": "Key Substructure Learning with Chemical Intuition for Material Property Prediction",
+      "text": "Peiliang Zhang, Jingling Yuan*, Lin Li, et al.\nProceedings of the 29th International Conference on Database Systems for Advanced Applications. 2024: 87-103.\nCCF B会议",
+      "url": "https://link.springer.com/chapter/10.1007/978-981-97-5575-2_6",
+      "key": "MIGD",
+      "demo": false,
+      "featured": false
+    },
+    {
+      "label": "2024",
       "title": "Legal Judgment Prediction via Graph Boosting with Constraints",
       "text": "Suxing Tong, Jingling Yuan*, Peiliang Zhang, et al.\nInformation Processing & Management, 2024, 61(3): 103663.\n中科院一区",
       "url": "https://www.sciencedirect.com/science/article/pii/S0306457324000232",
@@ -286,9 +250,45 @@
     },
     {
       "label": "2023",
+      "title": "IEA-GNN: Anchor-aware Graph Neural Network Fused with Information Entropy for Node Classification and Link Prediction",
+      "text": "Peiliang Zhang, Jiatao Chen, Chao Che*, et al.\nInformation Sciences. 2023, 634: 665-676.\n中科院一区",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0020025523003171",
+      "key": "MRML",
+      "demo": false,
+      "featured": false
+    },
+    {
+      "label": "2023",
+      "title": "KSGTN-DDI: Key Substructure-Aware Graph Transformer Network for Drug-Drug Interaction Prediction",
+      "text": "Peiliang Zhang, Yuanjie Liu, Zhishu Shen*.\nProceedings of the 17th IEEE International Conference on Bioinformatics and Biomedicine. 2023: 974-977.\nCCF B会议",
+      "url": "https://ieeexplore.ieee.org/document/10385795",
+      "key": "MIGD",
+      "demo": false,
+      "featured": false
+    },
+    {
+      "label": "2023",
       "title": "CariesFG: A fine-grained RGB image classification framework with attention mechanism for dental caries",
       "text": "Hao Jiang, Peiliang Zhang, Chao Che*, et al.\nEngineering Applications of Artificial Intelligence. 2023, 123: 106306.\n中科院一区",
       "url": "https://doi.org/10.1016/j.engappai.2023.106306",
+      "key": "KMHC",
+      "demo": false,
+      "featured": false
+    },
+    {
+      "label": "2022",
+      "title": "DeepMGT-DTI: Transformer Network Incorporating Multilayer Graph Information for Drug-Target Interaction Prediction",
+      "text": "Peiliang Zhang, Ziqi Wei, Chao Che*, et al.\nComputers in Biology and Medicine. 2022, 142: 105214.\n中科院二区",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0010482522000063",
+      "key": "MIGD",
+      "demo": false,
+      "featured": false
+    },
+    {
+      "label": "2021",
+      "title": "Constrained Transformer Network for ECG Signal Processing and Arrhythmia Classification",
+      "text": "Chao Che*, Peiliang Zhang, Min Zhu, et al.\nBMC Medical Informatics and Decision Making. 2021, 21(1): 1-13.\n中科院三区",
+      "url": "https://bmcmedinformdecismak.biomedcentral.com/articles/10.1186/s12911-021-01546-2",
       "key": "KMHC",
       "demo": false,
       "featured": false
