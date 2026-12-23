@@ -50,18 +50,18 @@
       "demo": false
     },
     {
-      "slug": "people-02",
-      "body": "中科院软件所研究生。",
-      "group": "硕士研究生",
-      "title": "王丝影",
-      "text": "中药重定位",
-      "demo": false
-    },
-    {
       "slug": "people-03",
       "body": "同济大学直博生。",
       "group": "博士研究生",
       "title": "刘晶",
+      "text": "中药重定位",
+      "demo": false
+    },
+    {
+      "slug": "people-02",
+      "body": "中科院软件所研究生。",
+      "group": "硕士研究生",
+      "title": "王丝影",
       "text": "中药重定位",
       "demo": false
     },
