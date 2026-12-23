@@ -1,0 +1,64 @@
+            type: object
+            list: true
+            fields:
+              - name: image
+                label: 图片
+                type: image
+              - name: caption
+                label: 图注
+                type: string
+          - name: slug
+            label: 固定链接标识（同类内唯一）
+            type: string
+            required: true
+          - name: body
+            label: 详情正文或个人简介
+            type: text
+          - name: label
+            label: 日期或年份
+            type: string
+          - name: category
+            label: 活动类别
+            type: string
+          - name: title
+            label: 标题或姓名
+            type: string
+          - name: text
+            label: 正文或作者及出处
+            type: text
+          - name: url
+            label: 链接
+            type: string
+          - name: demo
+            label: 标为示例
+            type: boolean
+      - name: datasets
+        label: 数据共享
+        type: object
+        list: true
+        fields:
+          - name: slug
+            label: 固定链接标识（同类内唯一）
+            type: string
+            required: true
+          - name: body
+            label: 详情正文或个人简介
+            type: text
+          - name: title
+            label: 数据名称
+            type: string
+          - name: text
+            label: 数据说明
+            type: text
+          - name: sample
+            label: 基本示例 CSV
+            type: text
+          - name: output
+            label: 已有成果
+            type: text
+          - name: url
+            label: 链接
+            type: string
+          - name: demo
+            label: 标为示例
+            type: boolean
