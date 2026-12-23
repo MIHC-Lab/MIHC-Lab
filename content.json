@@ -212,7 +212,6 @@
       "label": "2026",
       "title": "Unveiling deceptive narratives: Interpretable machine learning for rhetorical device analysis in fake news detection",
       "text": "Kai Meng, Jiachun Wu, Peiliang Zhang, et al.\nTelematics and Informatics. 2026: 102466.\nSSCI 1区, 中科院一区,",
-      "key": "Others",
       "demo": false,
       "featured": false
     },
@@ -222,6 +221,75 @@
       "text": "Haixue Zhao, Yunjiong Liu, Peiliang Zhang, et al.\nIEEE Journal of Biomedical and Health Informatics. 2026, 30(7): 5820-5831.\n中科院二区",
       "url": "https://ieeexplore.ieee.org/abstract/document/11316393",
       "key": "MIGD",
+      "demo": false,
+      "featured": false
+    },
+    {
+      "label": "2025",
+      "title": "Zero-Shot Learning for Materials Science Texts: Leveraging Duck Typing Principles",
+      "text": "Xin Zhang, Peiliang Zhang, Jingling Yuan*, et al.\nProceedings of the 39th Annual AAAI Conference on Artificial Intelligence. 2025, 39(1): 1129-1137.\nCCF A会议",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/32100",
+      "key": "MRML",
+      "demo": false,
+      "featured": false
+    },
+    {
+      "label": "2025",
+      "title": "Audio-Visual Instance Segmentation",
+      "text": "Ruohao Guo, Xianghua Ying, Yaru Chen, Dantong Niu, Guangyao Li, Liao Qu, Yanyu Qi, Jinxing Zhou, Bowei Xing, Wenzhen Yue, Ji Shi, Qixun Wang, Peiliang Zhang, Buwen Liang.\nProceedings of the 42nd IEEE/CVF Conference on Computer Vision and Pattern Recognition. 2025: 13550-13560.\nCCF A会议\n",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Guo_Audio-Visual_Instance_Segmentation_CVPR_2025_paper.html",
+      "demo": false,
+      "featured": false
+    },
+    {
+      "label": "2025",
+      "title": "A Structure-Aware Routing based Anomaly Detection for Industrial Multi-Sensor Time Series",
+      "text": "Qixuan Zhao, Jingling Yuan*, Peiliang Zhang, et al.\nEngineering Applications of Artificial Intelligence, 2025, 162: 112765.\n中科院一区",
+      "url": "https://doi.org/10.1016/j.engappai.2025.112765",
+      "demo": false,
+      "featured": false
+    },
+    {
+      "label": "2025",
+      "title": "MGTNSyn: Molecular Structure-Aware Graph Transformer Network with Relational Attention for Drug Synergy Prediction",
+      "text": "Yunjiong Liu, Peilliang Zhang, Dongyang Li, et al.\nExpert Systems With Applications, 2025, 282: 127699.\n中科院一区",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0957417425013211",
+      "key": "MIGD",
+      "demo": false,
+      "featured": false
+    },
+    {
+      "label": "2025",
+      "title": "Active Knowledge Structuring for Large Language Models in Materials Science Text Mining",
+      "text": "Xin Zhang, Jingling Yuan*, Peiliang Zhang, et al.\nTransactions of the Association for Computational Linguistics, 2025, 13: 1186–1203.\n中科院二区\n",
+      "url": "https://doi.org/10.1162/TACL.a.36",
+      "key": "MRML",
+      "demo": false,
+      "featured": false
+    },
+    {
+      "label": "2024",
+      "title": "Legal Judgment Prediction via Graph Boosting with Constraints",
+      "text": "Suxing Tong, Jingling Yuan*, Peiliang Zhang, et al.\nInformation Processing & Management, 2024, 61(3): 103663.\n中科院一区",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0306457324000232",
+      "demo": false,
+      "featured": false
+    },
+    {
+      "label": "2024",
+      "title": "SDDSynergy: Learning Important Molecular Substructures for Explainable Anti-Cancer Drug Synergy Prediction",
+      "text": "Yunjiong Liu, Peiliang Zhang, Chao Che*, et al.\nJournal of Chemical Information and Modeling. 2024, 64(24): 9551-9562.\n中科院二区\n",
+      "url": "https://pubs.acs.org/doi/10.1021/acs.jcim.4c00177",
+      "key": "MIGD",
+      "demo": false,
+      "featured": false
+    },
+    {
+      "label": "2023",
+      "title": "CariesFG: A fine-grained RGB image classification framework with attention mechanism for dental caries",
+      "text": "Hao Jiang, Peiliang Zhang, Chao Che*, et al.\nEngineering Applications of Artificial Intelligence. 2023, 123: 106306.\n中科院一区",
+      "url": "https://doi.org/10.1016/j.engappai.2023.106306",
+      "key": "KMHC",
       "demo": false,
       "featured": false
     }
