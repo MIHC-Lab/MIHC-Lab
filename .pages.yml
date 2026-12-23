@@ -1,3 +1,185 @@
+media:
+  input: images
+  output: images
+content:
+  - name: lab
+    label: 网站内容
+    type: file
+    path: content.json
+    format: json
+    fields:
+      - name: lab
+        label: 团队简称
+        type: string
+      - name: name
+        label: 中文名
+        type: string
+      - name: english
+        label: 英文名
+        type: string
+      - name: center
+        label: 依托平台
+        type: string
+      - name: intro
+        label: 首页简介
+        type: text
+      - name: about
+        label: 团队介绍
+        type: text
+      - name: research
+        label: 研究方向
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: 标题或姓名
+            type: string
+          - name: en
+            label: 英文名
+            type: string
+          - name: text
+            label: 正文或作者及出处
+            type: text
+          - name: detail
+            label: 研究重点
+            type: text
+          - name: key
+            label: 方向标识
+            type: string
+          - name: method
+            label: 研究方法与评估
+            type: text
+      - name: news
+        label: 新闻
+        type: object
+        list: true
+        fields:
+          - name: slug
+            label: 固定链接标识（同类内唯一）
+            type: string
+            required: true
+          - name: body
+            label: 详情正文或个人简介
+            type: text
+          - name: label
+            label: 日期或年份
+            type: string
+          - name: title
+            label: 标题或姓名
+            type: string
+          - name: text
+            label: 正文或作者及出处
+            type: text
+          - name: url
+            label: 链接
+            type: string
+          - name: demo
+            label: 标为示例
+            type: boolean
+      - name: people
+        label: 人员
+        type: object
+        list: true
+        fields:
+          - name: photo
+            label: 个人照片
+            type: image
+          - name: slug
+            label: 固定链接标识（同类内唯一）
+            type: string
+            required: true
+          - name: body
+            label: 详情正文或个人简介
+            type: text
+          - name: group
+            label: 人员类别
+            type: string
+          - name: title
+            label: 标题或姓名
+            type: string
+          - name: text
+            label: 正文或作者及出处
+            type: text
+          - name: url
+            label: 链接
+            type: string
+          - name: demo
+            label: 标为示例
+            type: boolean
+      - name: papers
+        label: 论文
+        type: object
+        list: true
+        fields:
+          - name: label
+            label: 日期或年份
+            type: string
+          - name: title
+            label: 标题或姓名
+            type: string
+          - name: text
+            label: 正文或作者及出处
+            type: text
+          - name: url
+            label: 链接
+            type: string
+          - name: key
+            label: 方向标识
+            type: string
+          - name: demo
+            label: 标为示例
+            type: boolean
+          - name: featured
+            label: 首页精选
+            type: boolean
+      - name: scholar
+        label: 学术主页
+        type: string
+      - name: join
+        label: 联系说明
+        type: text
+      - name: email
+        label: 公开邮箱
+        type: string
+      - name: address
+        label: 地址
+        type: string
+      - name: patents
+        label: 专利
+        type: object
+        list: true
+        fields:
+          - name: label
+            label: 日期或年份
+            type: string
+          - name: title
+            label: 标题或姓名
+            type: string
+          - name: text
+            label: 正文或作者及出处
+            type: text
+          - name: url
+            label: 链接
+            type: string
+          - name: key
+            label: 方向标识
+            type: string
+          - name: demo
+            label: 标为示例
+            type: boolean
+          - name: featured
+            label: 首页精选
+            type: boolean
+      - name: admit
+        label: 招生说明
+        type: text
+      - name: activities
+        label: 团队活动
+        type: object
+        list: true
+        fields:
+          - name: gallery
+            label: 活动图片
             type: object
             list: true
             fields:
