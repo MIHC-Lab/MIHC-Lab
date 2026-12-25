@@ -50,43 +50,55 @@
       "demo": false
     },
     {
+      "photo": "images/liujing.jpg",
       "slug": "people-03",
       "body": "同济大学直博生。",
-      "group": "博士研究生",
+      "group": "访问学生",
       "title": "刘晶",
-      "text": "中药重定位",
+      "text": "直博生· 中药重定位",
       "demo": false
     },
     {
+      "photo": "images/wangsiying.jpg",
       "slug": "people-02",
       "body": "中科院软件所研究生。",
-      "group": "硕士研究生",
+      "group": "访问学生",
       "title": "王丝影",
-      "text": "中药重定位",
+      "text": "硕士研究生· 中药重定位",
       "demo": false
     },
     {
       "slug": "people-04",
       "body": "奥克兰大学研究生。",
-      "group": "硕士研究生",
+      "group": "访问学生",
       "title": "韩逸",
-      "text": "药物协同",
+      "text": "硕士研究生· 药物协同预测",
       "demo": false
     },
     {
+      "photo": "images/wuxi.jpg",
       "slug": "people-05",
       "body": "大连大学研究生",
-      "group": "硕士研究生",
+      "group": "访问学生",
       "title": "吴茜",
-      "text": "中药重定位",
+      "text": "硕士研究生· 中药重定位",
       "demo": false
     },
     {
       "slug": "people-06",
       "body": "大连大学研究生",
-      "group": "硕士研究生",
+      "group": "访问学生",
       "title": "吴其锦",
-      "text": "药物重定位",
+      "text": "硕士研究生· 药物重定位",
+      "demo": false
+    },
+    {
+      "photo": "images/tianmiao.jpg",
+      "slug": "people-07",
+      "body": "大连大学研究生",
+      "group": "访问学生",
+      "title": "田苗",
+      "text": "硕士研究生· 中药重定位",
       "demo": false
     }
   ],
